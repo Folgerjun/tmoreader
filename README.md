@@ -3,8 +3,6 @@
 在 PowerShell / Windows Terminal / Linux 终端中阅读 **PDF / EPUB / TXT**,
 渲染成**伪代码 / 伪日志 / 伪 git diff** 三种风格,远看就像在认真工作 🥷。
 
-![styles](docs/styles.png)
-
 ---
 
 ## ✨ 特性
