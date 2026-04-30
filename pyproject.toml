@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tmoreader"
+version = "0.1.0"
+description = "Terminal Moyu Reader - 在终端里伪装成代码/日志/diff 阅读 PDF / EPUB / TXT"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "tmoreader" }]
+license = { text = "MIT" }
+dependencies = [
+    "textual>=0.58",
+    "rich>=13.7",
+    "click>=8.1",
+    "PyMuPDF>=1.24",
+    "EbookLib>=0.18",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "platformdirs>=4.2",
+    "colorama>=0.4.6; sys_platform == 'win32'",
+]
+
+[project.scripts]
+tmoread = "tmoreader.cli:main"
+tmoreader = "tmoreader.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tmoreader*"]

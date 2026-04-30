@@ -1,0 +1,20 @@
+# Build outputs
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Project
+.tmoreader/
+*.pdf
+*.epub
+sample/
